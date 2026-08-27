@@ -1,0 +1,27 @@
+Data Analyst — Role Requirements
+
+We are looking for a Data Analyst to analyze business data and provide meaningful insights.
+
+Required Skills:
+- Python
+- SQL
+- Pandas
+- NumPy
+- Excel
+- Power BI
+- Data Analysis
+- Data Visualization
+
+Responsibilities:
+- Collect, clean, and analyze structured data.
+- Write SQL queries to retrieve and analyze data.
+- Use Python and Pandas for data processing.
+- Create dashboards and reports using Power BI.
+- Identify trends, patterns, and business insights.
+- Present findings clearly to stakeholders.
+
+Preferred Qualifications:
+- Bachelor's degree in Data Science, Computer Science, Statistics, or a related field.
+- Knowledge of Machine Learning is a plus.
+- Good analytical and problem-solving skills.
+- Strong communication skills.
